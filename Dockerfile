@@ -1,4 +1,6 @@
 ## Parent image
+# Dockerfile for the app 
+# Python 3.10
 FROM python:3.10-slim
 
 ## Essential environment variables

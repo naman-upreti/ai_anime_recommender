@@ -1,3 +1,6 @@
+
+# this is the kubernetes config file for the llmops app
+
 apiVersion: apps/v1
 kind: Deployment
 metadata:
